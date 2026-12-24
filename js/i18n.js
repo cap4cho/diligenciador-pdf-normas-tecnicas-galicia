@@ -12,8 +12,8 @@ const AUTOFIRMA_URL = 'https://firmaelectronica.gob.es/Home/Descargas.html';
 
 const I18N = {
     gl: {
-        'app.title': 'Diligenciador de documentos PDF',
-        'app.subtitle': 'Engade a dilixencia como firma electrónica visible (PAdES) a moitos PDF dunha vez, co teu certificado e a túa AutoFirma.',
+        'app.title': 'Diligenciador de PDF · Normas técnicas de planeamento urbanístico de Galicia',
+        'app.subtitle': 'Engade a dilixencia como firma electrónica visible (PAdES) aos PDF dos instrumentos de planeamento, moitos dunha vez, co teu certificado e a túa AutoFirma.',
         'lang.label': 'Idioma',
         'req.title': 'Antes de empezar',
         'req.body': 'Precisas un ordenador de escritorio con <a href="{url}" target="_blank" rel="noopener">AutoFirma</a> 1.8 ou posterior instalada e Chrome, Edge ou Firefox. A primeira vez o navegador pedirá permiso para abrir AutoFirma.',
@@ -167,11 +167,11 @@ const I18N = {
         'cfg.defaultText': 'DILIXENCIA para facer constar que o presente documento foi aprobado [inicialmente / provisionalmente / definitivamente] por [órgano] en sesión do día [dd.mm.aaaa].',
         'err.pdfjs': 'Non se puido cargar pdf.js (sen conexión?)',
         'err.readPdf': 'Non se puido ler o PDF',
-        'footer': 'Usa AutoScript e AutoFirma do Goberno de España (licenza EUPL), pdf.js e JSZip.',
+        'footer': 'Proxecto independente, non oficial da Xunta de Galicia. Usa AutoScript e AutoFirma do Goberno de España (licenza EUPL), pdf.js e JSZip.',
     },
     es: {
-        'app.title': 'Diligenciador de documentos PDF',
-        'app.subtitle': 'Añade la diligencia como firma electrónica visible (PAdES) a muchos PDF a la vez, con tu certificado y tu AutoFirma.',
+        'app.title': 'Diligenciador de PDF · Normas técnicas de planeamiento urbanístico de Galicia',
+        'app.subtitle': 'Añade la diligencia como firma electrónica visible (PAdES) a los PDF de los instrumentos de planeamiento, muchos a la vez, con tu certificado y tu AutoFirma.',
         'lang.label': 'Idioma',
         'req.title': 'Antes de empezar',
         'req.body': 'Necesitas un ordenador de escritorio con <a href="{url}" target="_blank" rel="noopener">AutoFirma</a> 1.8 o posterior instalada y Chrome, Edge o Firefox. La primera vez el navegador pedirá permiso para abrir AutoFirma.',
@@ -325,11 +325,11 @@ const I18N = {
         'cfg.defaultText': 'DILIGENCIA para hacer constar que el presente documento fue aprobado [inicialmente / provisionalmente / definitivamente] por [órgano] en sesión del día [dd.mm.aaaa].',
         'err.pdfjs': 'No se pudo cargar pdf.js (¿sin conexión?)',
         'err.readPdf': 'No se pudo leer el PDF',
-        'footer': 'Usa AutoScript y AutoFirma del Gobierno de España (licencia EUPL), pdf.js y JSZip.',
+        'footer': 'Proyecto independiente, no oficial de la Xunta de Galicia. Usa AutoScript y AutoFirma del Gobierno de España (licencia EUPL), pdf.js y JSZip.',
     },
     ca: {
-        'app.title': 'Diligenciador de documents PDF',
-        'app.subtitle': 'Afegeix la diligència com a signatura electrònica visible (PAdES) a molts PDF alhora, amb el teu certificat i el teu AutoFirma.',
+        'app.title': 'Diligenciador de PDF · Normes tècniques de planejament urbanístic de Galícia',
+        'app.subtitle': 'Afegeix la diligència com a signatura electrònica visible (PAdES) als PDF dels instruments de planejament, molts alhora, amb el teu certificat i el teu AutoFirma.',
         'lang.label': 'Idioma',
         'req.title': 'Abans de començar',
         'req.body': 'Necessites un ordinador d\'escriptori amb <a href="{url}" target="_blank" rel="noopener">AutoFirma</a> 1.8 o posterior instal·lat i Chrome, Edge o Firefox. La primera vegada el navegador demanarà permís per obrir AutoFirma.',
@@ -483,11 +483,11 @@ const I18N = {
         'cfg.defaultText': 'DILIGÈNCIA per fer constar que aquest document va ser aprovat [inicialment / provisionalment / definitivament] per [òrgan] en la sessió del dia [dd.mm.aaaa].',
         'err.pdfjs': 'No s\'ha pogut carregar pdf.js (sense connexió?)',
         'err.readPdf': 'No s\'ha pogut llegir el PDF',
-        'footer': 'Fa servir AutoScript i AutoFirma del Govern d\'Espanya (llicència EUPL), pdf.js i JSZip.',
+        'footer': 'Projecte independent, no oficial de la Xunta de Galicia. Fa servir AutoScript i AutoFirma del Govern d\'Espanya (llicència EUPL), pdf.js i JSZip.',
     },
     eu: {
-        'app.title': 'PDF dokumentuak diligentziatzeko tresna',
-        'app.subtitle': 'Gehitu diligentzia sinadura elektroniko ikusgai gisa (PAdES) PDF askori aldi berean, zure ziurtagiriarekin eta zure AutoFirmarekin.',
+        'app.title': 'PDFak diligentziatzeko tresna · Galiziako hirigintza-plangintzako arau teknikoak',
+        'app.subtitle': 'Gehitu diligentzia sinadura elektroniko ikusgai gisa (PAdES) hirigintza-plangintzako PDF askori aldi berean, zure ziurtagiriarekin eta zure AutoFirmarekin.',
         'lang.label': 'Hizkuntza',
         'req.title': 'Hasi aurretik',
         'req.body': 'Mahaigaineko ordenagailu bat behar duzu, <a href="{url}" target="_blank" rel="noopener">AutoFirma</a> 1.8 edo berriagoa instalatuta eta Chrome, Edge edo Firefox nabigatzailearekin. Lehen aldian, nabigatzaileak AutoFirma irekitzeko baimena eskatuko du.',
@@ -641,7 +641,7 @@ const I18N = {
         'cfg.defaultText': 'DILIGENTZIA, jasota gera dadin dokumentu hau [hasieran / behin-behinean / behin betiko] onartu zuela [organoa]k [uuuu.hh.ee]ko saioan.',
         'err.pdfjs': 'Ezin izan da pdf.js kargatu (konexiorik gabe?)',
         'err.readPdf': 'Ezin izan da PDFa irakurri',
-        'footer': 'Espainiako Gobernuaren AutoScript eta AutoFirma (EUPL lizentzia), pdf.js eta JSZip erabiltzen ditu.',
+        'footer': 'Proiektu independentea, ez da Xunta de Galiciaren ofiziala. Espainiako Gobernuaren AutoScript eta AutoFirma (EUPL lizentzia), pdf.js eta JSZip erabiltzen ditu.',
     },
 };
 

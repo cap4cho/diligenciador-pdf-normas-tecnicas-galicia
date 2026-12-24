@@ -1,6 +1,6 @@
-# Diligenciador de documentos PDF
+# Diligenciador de PDF · Normas técnicas de planeamiento urbanístico de Galicia
 
-Web estática que añade una diligencia como **firma electrónica visible (PAdES)** a muchos PDF a la vez.
+Web estática que añade una diligencia como **firma electrónica visible (PAdES)** a los PDF de los instrumentos de planeamiento urbanístico, muchos a la vez.
 La firma la hace la **AutoFirma instalada en el ordenador de cada usuario**, con su propio certificado.
 Los PDF **no se suben a ningún servidor**: se leen, se firman y se empaquetan en un ZIP dentro del navegador.
 
@@ -8,6 +8,21 @@ Interfaz en gallego, castellano, catalán y euskera.
 
 > Proyecto independiente. No es un producto oficial de la Xunta de Galicia, del Gobierno de España ni de AutoFirma.
 > Revisa el resultado antes de incorporarlo a un expediente.
+
+## Las Normas técnicas
+
+Las [Normas técnicas de planeamiento urbanístico de Galicia](https://territorioeurbanismo.xunta.gal/es/normativa/normas-tecnicas-de-planeamiento-urbanistico) regulan, entre otros aspectos, el formato de los documentos de planeamiento y su **diligenciado digital**:
+
+- Orden del 10 de octubre de 2019 (DOG núm. 224, 25.11.2019), en vigor desde el 25.05.2020.
+- Orden del 8 de abril de 2022 (DOG núm. 78, 25.04.2022), que las modifica, actualiza los anexos y añade el 9B.
+
+Anexos más relacionados con esta herramienta:
+
+- **Anexo 5:** modelo de cajetín y formato A1, A2, A3 y A4.
+- **Anexo 9:** declaración responsable.
+- **Anexo 9B:** declaración responsable del proceso de diligenciado.
+
+La herramienta ayuda a colocar y firmar la diligencia, pero no comprueba que el documento cumpla las Normas. Las posiciones que trae por defecto son un punto de partida: ajústalas al cajetín de tus planos. Consulta siempre la versión vigente en la página de la Xunta.
 
 ## Publicarla
 
@@ -30,7 +45,7 @@ Interfaz en gallego, castellano, catalán y euskera.
 ## Probarla en local
 
 AutoScript **no funciona si la página se abre desde `localhost` o `127.0.0.1`**.
-En XAMPP, ábrela con la IP de red del equipo, por ejemplo `http://IP-DEL-EQUIPO/diligenciador-pdf/`.
+En XAMPP, ábrela con la IP de red del equipo, por ejemplo `http://IP-DEL-EQUIPO/diligenciador-pdf-normas-tecnicas-galicia/`.
 
 ## Cómo funciona
 
