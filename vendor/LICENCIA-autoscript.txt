@@ -1,0 +1,11 @@
+autoscript.js — AutoScript 1.10.1 (Cliente @firma)
+
+Copia sin modificar del fichero publicado por el Gobierno de España en:
+https://github.com/ctt-gob-es/clienteafirma
+  afirma-ui-miniapplet-deploy/src/main/webapp/js/autoscript.js
+
+Descarga oficial alternativa (paquete "AutoScript"):
+https://administracionelectronica.gob.es/ctt/clienteafirma/descargas
+
+Licencia: doble licencia GPL 2+ / EUPL 1.1, que permite usarlo, modificarlo y
+redistribuirlo. Texto de las licencias en la carpeta "licenses", junto a este archivo.

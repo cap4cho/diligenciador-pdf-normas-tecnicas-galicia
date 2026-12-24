@@ -1,0 +1,19 @@
+# Documentos: nunca subir expedientes reales
+*.pdf
+*.zip
+_informe_firma.json
+dilixencia*.txt
+
+# Certificados y claves
+*.p12
+*.pfx
+*.pem
+*.key
+
+# Sistema y editor
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+.claude/
